@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - master
+      - setup-ci
 
 jobs:
   build:
